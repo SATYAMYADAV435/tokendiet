@@ -31,3 +31,14 @@ success — a 503 that tells the truth.
 
 Next: deploy, screenshots, demo video, customer conversations, and
 one real improvement per day until submission on 21 Dec.
+
+## 2026-12-18 — Code is on GitHub; CI caught a real bug
+
+All 49 files are now in the public repo (11 commits, uploaded via
+the GitHub web UI after the app-permission route 403'd). CI run #1
+failed immediately at `npm ci`: eslint peer ranges disagreed
+across the tree. Fixed by pinning eslint ^9.39.5 and
+@types/node ^22 (matching CI's Node 22), regenerating the
+lockfile, and re-verifying clean `npm ci` + lint + typecheck +
+14/14 tests + production build locally. Lesson: green locally
+means nothing if a clean install can't reproduce it.

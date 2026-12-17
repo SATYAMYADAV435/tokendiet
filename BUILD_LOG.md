@@ -41,3 +41,23 @@ multi-child divs. Blockers needing accounts/decisions: GitHub repo
 creation + Vercel deploy, Supabase/Resend/LLM keys if we want live
 lead storage and AI parsing, and the 3 real customer conversations
 (still to do — see CUSTOMER_CONVERSATIONS.md).
+
+## Day 4 — 2026-12-18
+Hours: ~1
+What I did: Got all 49 files onto GitHub (public repo
+SATYAMYADAV435/tokendiet, 11 commits via web upload after the
+GitHub App write-permission route kept returning 403). First CI
+run failed at `npm ci` with an ERESOLVE peer conflict around
+eslint. Fixed it properly instead of forcing: pinned eslint to
+^9.39.5 (the range eslint-config-next 16.5.3 and its plugins
+actually support) and bumped @types/node to ^22 to match the CI
+Node 22 runtime and vitest's peer range, then regenerated
+package-lock.json. Verified from a clean state: `npm ci`
+succeeds, lint and typecheck are clean, all 14 tests pass, and
+the production build is green.
+What I learned / blockers: A lockfile that installs on my
+machine is not proof CI can install it — peer ranges have to
+agree across the whole tree, and `npm ls` showing "invalid"
+entries was the warning sign I should have caught on Day 3.
+Still open: Vercel deploy, demo video, and the 3 real customer
+conversations.
