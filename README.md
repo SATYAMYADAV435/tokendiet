@@ -7,8 +7,10 @@ exactly what to downgrade, route, batch and cache across OpenAI,
 Anthropic, Google Gemini, Mistral, DeepSeek and open-weight models on
 Groq/Together, with the maths shown and no savings invented.
 
-- **Live URL:** _TODO after deploy_
-- **Demo video:** _TODO (≤3 min) after deploy_
+- **Live URL:** [tokendiet-six.vercel.app](https://tokendiet-six.vercel.app)
+- **Demo video:** [docs/demo.mp4](docs/demo.mp4) — 25-second screenshot
+  walkthrough (landing → results → shareable report), honestly a
+  slideshow of the screenshots below, not a screen recording
 
 ## Screenshots
 
@@ -62,6 +64,12 @@ npm run lint
 npm run typecheck
 npm run build
 ```
+
+Deployed on Vercel (Hobby/free) at
+[https://tokendiet-six.vercel.app](https://tokendiet-six.vercel.app) —
+import the repo in Vercel with framework preset Next.js, root
+directory `./`, no env vars required; set `NEXT_PUBLIC_SITE_URL` to
+the deployment URL for correct OG tags.
 
 ## Environment variables
 
